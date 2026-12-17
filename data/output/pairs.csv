@@ -1,0 +1,11 @@
+matched_pair_id,scaffold_a,scaffold_b,mol_a,mol_b,smiles_a,smiles_b,attachment_points,IC50_a,IC50_b,IC50_ratio
+MP_1,Phenyl,Pyridine,cmpd_A_R1_H,cmpd_B_R1_H,NC(=O)c1ccccc1,NC(=O)c1ccccn1,1;2;3;4;5,1016.73,511.26,1.99
+MP_2,Phenyl,Pyridine,cmpd_A_R1_H,cmpd_B_N_H,NC(=O)c1ccccc1,NC(=O)c1ccccn1,1;2;3;4;5,1016.73,438.35,2.32
+MP_3,Phenyl,Pyridine,cmpd_A_N_H,cmpd_B_R1_H,NC(=O)c1ccccc1,NC(=O)c1ccccn1,1;2;3;4;5,973.61,511.26,1.9
+MP_4,Phenyl,Pyridine,cmpd_A_N_H,cmpd_B_N_H,NC(=O)c1ccccc1,NC(=O)c1ccccn1,1;2;3;4;5,973.61,438.35,2.22
+MP_5,Phenyl,Pyridine,cmpd_A_R1_F,cmpd_B_R1_F,NC(=O)c1cccc(F)c1,NC(=O)c1cccc(F)n1,1;2;3;4;5,639.1,291.68,2.19
+MP_6,Phenyl,Pyridine,cmpd_A_R1_Cl,cmpd_B_R1_Cl,NC(=O)c1cccc(Cl)c1,NC(=O)c1cccc(Cl)n1,1;2;3;4;5,404.0,237.07,1.7
+MP_7,Phenyl,Pyridine,cmpd_A_R1_C,cmpd_B_R1_C,Cc1cccc(C(N)=O)c1,Cc1cccc(C(N)=O)n1,1;2;3;4;5,764.51,410.55,1.86
+MP_8,Phenyl,Pyridine,cmpd_A_R1_OC,cmpd_B_R1_OC,COc1cccc(C(N)=O)c1,COc1cccc(C(N)=O)n1,1;2;3;4;5,2045.73,986.75,2.07
+MP_9,Phenyl,Pyridine,cmpd_A_N_C,cmpd_B_N_C,CNC(=O)c1ccccc1,CNC(=O)c1ccccn1,1;2;3;4;5,464.7,248.01,1.87
+MP_10,Phenyl,Pyridine,cmpd_A_N_CC,cmpd_B_N_CC,CCNC(=O)c1ccccc1,CCNC(=O)c1ccccn1,1;2;3;4;5,864.8,447.44,1.93

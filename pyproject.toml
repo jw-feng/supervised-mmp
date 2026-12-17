@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mmp-scaffold"
+version = "0.1.0"
+description = "Scaffold-anchored matched molecular pair (MMP) tool"
+readme = "README.md"
+requires-python = ">=3.10"
+# rdkit is intentionally not listed: it is usually provided by conda, and
+# pip would otherwise try to install a second copy over it.
+
+[project.scripts]
+mmp-scaffold = "mmp_scaffold.cli:main"
+
+[tool.setuptools]
+packages = ["mmp_scaffold"]
